@@ -1,0 +1,60 @@
+{
+  "rat_process_names": [
+    "njrat", "bladabindi", "nanocore", "darkcomet", "quasar", "asyncrat",
+    "remcos", "orcus", "xworm", "venomclient", "dcrat", "warzone",
+    "revenge", "gh0st", "meterpreter", "beacon.exe", "cobaltstrike",
+    "redline", "raccoon", "vidar", "lummastealer", "agenttesla",
+    "formbook", "lokibot", "hawkeye", "keylogger", "perses", "adwind",
+    "jrat", "cybergate", "blackshades", "predator", "spynote", "androrat"
+  ],
+  "rat_ports": [
+    4444, 5552, 1177, 1604, 4782, 6606, 8808, 5655, 2404, 5200,
+    50050, 6666, 7777, 3333, 1337, 12345, 54321, 31337, 1337, 8000,
+    9001, 4443, 7778
+  ],
+  "system_names": [
+    "svchost.exe", "lsass.exe", "csrss.exe", "winlogon.exe",
+    "services.exe", "explorer.exe", "conhost.exe", "smss.exe",
+    "wininit.exe", "taskhostw.exe", "spoolsv.exe", "dwm.exe",
+    "rundll32.exe", "regsvr32.exe", "dllhost.exe", "lsm.exe",
+    "winlogon.exe", "userinit.exe", "fontdrvhost.exe"
+  ],
+  "legit_system_dirs": [
+    "c:\\windows\\system32",
+    "c:\\windows\\syswow64",
+    "c:\\windows\\winsxs",
+    "c:\\windows"
+  ],
+  "suspicious_dirs": [
+    "\\appdata\\roaming\\",
+    "\\appdata\\local\\temp\\",
+    "\\windows\\temp\\",
+    "\\users\\public\\",
+    "\\downloads\\",
+    "\\$recycle.bin\\"
+  ],
+  "suspicious_autorun_terms": [
+    "powershell -enc",
+    "powershell.exe -enc",
+    "powershell -w hidden",
+    "-encodedcommand",
+    "frombase64string",
+    "mshta http",
+    "mshta vbscript",
+    "mshta javascript",
+    "javascript:",
+    "regsvr32 /s /u /i",
+    "rundll32 javascript",
+    "wscript.exe",
+    "cscript.exe",
+    " -windowstyle hidden",
+    "--headless",
+    "schtasks /create"
+  ],
+  "registry_patterns": [
+    "currentversion\\run",
+    "currentversion\\runonce",
+    "currentversion\\runservices",
+    "windows\\currentversion\\policies\\explorer\\run"
+  ]
+}

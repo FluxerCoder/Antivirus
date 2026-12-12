@@ -1,0 +1,26 @@
+{
+  "_comment": "Paths and process names that should never raise suspicion. Add your own trusted apps here.",
+  "paths": [
+    "c:\\windows\\system32\\",
+    "c:\\windows\\syswow64\\",
+    "c:\\program files\\",
+    "c:\\program files (x86)\\"
+  ],
+  "names": [
+    "svchost.exe", "lsass.exe", "csrss.exe", "winlogon.exe",
+    "services.exe", "explorer.exe", "conhost.exe", "smss.exe",
+    "wininit.exe", "spoolsv.exe", "dwm.exe", "taskhostw.exe",
+    "rundll32.exe", "regsvr32.exe", "dllhost.exe", "userinit.exe",
+    "fontdrvhost.exe", "msedge.exe", "chrome.exe", "firefox.exe",
+    "code.exe", "devenv.exe", "discord.exe", "steam.exe", "spotify.exe"
+  ],
+  "_file_skip_comment": "Path fragments (lowercase) skipped by the file scanner. Add trusted installer/temp patterns here.",
+  "file_skip_terms": [
+    "\\_mei",
+    "\\win11sdk_",
+    "\\windows kits\\",
+    "\\winsdk_",
+    "\\dismhost.exe",
+    "\\roblox\\"
+  ]
+}
